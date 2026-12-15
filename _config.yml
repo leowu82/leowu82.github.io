@@ -29,7 +29,6 @@ nav_exclude:                                            # The following paths ar
   - index.html
   - pages/tags.html
   - pages/404.html
-  - pages/index.md
   - documentation/partials/**                           # For Documentation Only
   - pages/blog.html # comment out this line if you want a blog!
 
@@ -117,7 +116,6 @@ defaults:
 ### Exclude from processing ###
 ## Add yours here if you have other stuff in your github.io page!!!**
 exclude:
-  - pages/index.md
   - README.md
   - README.md~
   - CONTRIBUTING.md
