@@ -1,0 +1,27 @@
+services:
+  jekyll:
+    build: .
+    ports:
+      - "127.0.0.1:4008:4008"
+    environment:
+      BUNDLE_APP_CONFIG: /usr/local/bundle
+      BUNDLE_JOBS: "4"
+      BUNDLE_RETRY: "3"
+    volumes:
+      - .:/site
+      - gems:/usr/local/bundle
+      - site:/site/_site
+      - cache:/site/.jekyll-cache
+      - sass:/site/.sass-cache
+    command:
+      - sh
+      - -ec
+      - |
+        bundle check || bundle install
+        exec bundle exec jekyll serve --host 0.0.0.0 --port 4008 --force_polling
+
+volumes:
+  gems:
+  site:
+  cache:
+  sass:
