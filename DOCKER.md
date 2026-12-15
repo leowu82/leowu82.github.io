@@ -23,9 +23,10 @@ Stop the server:
 docker compose down
 ```
 
-Ruby and gems run inside Docker. Images, installed gems, caches, and generated
-pages still occupy local disk space managed by Docker. The source files and
-`Gemfile.lock` remain in this repository.
+Ruby and gems run inside Docker. Images, installed gems, and caches still occupy
+local disk space managed by Docker. The source files, `Gemfile.lock`, and generated
+`_site/` pages remain in this repository. This lab's grader requires `_site/` to
+be committed and pushed along with the source files.
 
 To remove this project's containers and volumes, including installed gems:
 

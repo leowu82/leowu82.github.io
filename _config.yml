@@ -26,6 +26,7 @@ port: 4008
 
 ### Navbar Settings ###
 nav_exclude:                                            # The following paths are excluded from navbar
+  - index.html
   - pages/tags.html
   - pages/404.html
   - pages/index.md
@@ -116,6 +117,7 @@ defaults:
 ### Exclude from processing ###
 ## Add yours here if you have other stuff in your github.io page!!!**
 exclude:
+  - pages/index.md
   - README.md
   - README.md~
   - CONTRIBUTING.md
